@@ -3,7 +3,7 @@
 Marketing, support, how-to and privacy pages for the MoneyCue iOS app,
 served by GitHub Pages from the `main` branch.
 
-**Live:** https://cloudmustafa.github.io/milomoney/
+**Live:** https://cloudmustafa.github.io/moneycue/
 
 | Page | Purpose |
 |---|---|
@@ -21,3 +21,5 @@ site and the product look like the same thing. Both light and dark are designed.
 `.nojekyll` stops GitHub running the files through Jekyll, which is unnecessary here.
 
 Contact: amustafa2020@gmail.com
+
+The former /milomoney/ address is retained for existing App Store and shared links. Use the /moneycue/ address for future marketing, support and privacy URLs.
