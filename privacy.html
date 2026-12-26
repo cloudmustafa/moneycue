@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — MoneyCue</title>
+<meta name="description" content="MoneyCue collects no personal data. Your records stay on your device and in your own iCloud.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt=""> MoneyCue</a>
+    <nav class="site">
+      <a href="index.html">Home</a>
+      <a href="how-to.html">How to</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+    </nav>
+  </div>
+</header>
+<section class="aurora section">
+  <div class="wrap center">
+    <h1>Privacy Policy</h1>
+    <p class="lede">The short version: MoneyCue collects nothing about you, has no server to send
+      anything to, and keeps your financial records on your own device and in your own iCloud.</p>
+    <p class="updated">Last updated 21 December 2026</p>
+  </div>
+</section>
+
+<section class="section"><div class="wrap prose">
+
+<h2>1. Who this covers</h2>
+<p>This policy covers the MoneyCue app for iPhone and iPad, and this website. MoneyCue is made by an
+independent developer, contactable at
+<a href="mailto:amustafa2020@gmail.com">amustafa2020@gmail.com</a>.</p>
+
+<h2>2. What we collect</h2>
+<p><strong>Nothing.</strong> MoneyCue has no user accounts, no analytics, no crash-reporting service, no
+advertising identifiers and no third-party SDKs of any kind. We run no server to receive data, so no
+personal information, financial information or usage information is transmitted to us. Your records can sync through
+your own iCloud, as described in section 3, where we cannot see them.</p>
+<p>We cannot see your balances, your transactions, your questions to MoneyCue, or whether you use the app at all.</p>
+
+<h2>3. What the app stores, and where</h2>
+<p>Everything you enter — transactions, budgets, bills, accounts, savings goals, notes and preferences — is
+stored on your device using Apple's SwiftData framework, inside the app's private storage. It is
+protected by your device passcode and iOS file encryption, and optionally by Face ID or Touch ID if you turn
+on the app lock.</p>
+<p><strong>iCloud sync.</strong> Sync is on by default. While it is on, Apple's iCloud keeps a copy of these records in a
+private database that belongs to your own Apple Account, so your other devices can show them. We cannot access that
+database. You can turn sync off in <code>Settings → Privacy → Sync with iCloud</code>, then close and reopen the app; from
+then on, changes stay on that device. iCloud is governed by
+<a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+<p><strong>Receipt photos.</strong> If you photograph a receipt or pick one from your
+library, the image is stored on your device alongside your other records and attached
+to that transaction. It is re-encoded on the way in, which shrinks it and removes the
+metadata a photo normally carries — including the location where it was taken. Deleting
+the transaction deletes its photos with it, and you can delete any individual photo at
+any time. Receipt images are never included in the CSV or JSON export, because they
+would make the file enormous; they travel in your device backup, and in your own iCloud if sync is on.</p>
+
+<p>If you have iCloud Backup or encrypted local backups switched on, your device backup will include MoneyCue's
+data, as it does for other apps. Those backups are governed by
+<a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>, not this one. We have no access to them.</p>
+
+<h2>4. Network activity</h2>
+<p>The app contacts no server of ours, because there isn't one. The only network traffic it causes is:</p>
+<ul>
+  <li><strong>Apple's App Store / StoreKit</strong>, to fetch prices, to process a purchase or
+      subscription, and to restore a previous purchase. This is handled entirely by Apple. We never see or
+      receive your payment details — only whether this Apple Account has an active purchase or subscription.</li>
+  <li><strong>Apple's iCloud</strong>, to sync your records to your own private database, unless you turn sync off.</li>
+  <li><strong>Apple's speech recognition service</strong>, in the limited case described in section 7.</li>
+</ul>
+<p>Notifications are scheduled locally on your device. There is no push server, so no notification passes
+through us.</p>
+
+<h2>5. Apple Intelligence and Ask MoneyCue</h2>
+<p>On supported devices, MoneyCue uses Apple's on-device Foundation Models to interpret what you ask and to phrase
+the reply. This processing happens on your device.</p>
+<p>The model is only given the specific figures needed for the question in front of it — never your whole
+financial history. Every number is calculated by the app from your records; the model chooses which
+calculation to run and puts the result into a sentence. It is never the source of a figure.</p>
+<p>If Apple Intelligence is unavailable, not enabled, or you turn it off in MoneyCue's settings, the app answers
+from a built-in engine instead. No third-party AI service is used, and there are no external AI API keys in
+the app.</p>
+
+<h2>6. Camera, photos and reading receipts</h2>
+<p>The camera is used only when you tap to photograph a receipt. MoneyCue does not ask for
+access to your photo library at all: choosing an existing photo goes through Apple's
+own picker, which hands over the one image you select and shows the app nothing else.</p>
+<p>When you attach a receipt, MoneyCue reads the text on it to offer to fill in the amount,
+the shop and the date. That happens entirely on your device using Apple's Vision
+framework. The photo is not uploaded anywhere, and what it reads is only ever put into
+fields you have left empty — it never overwrites something you typed, and it tells you
+what it filled in.</p>
+
+<h2>7. Microphone and speech recognition</h2>
+<p>The microphone is used only when you tap it, for Voice Spend Entry or to ask MoneyCue a question out loud.
+Permission is requested at that moment, never at launch, and the app is fully usable by typing if you decline.
+Audio is not recorded to a file, and nothing is stored after the words have been transcribed.</p>
+<div class="note">
+  <p><strong>Please read this part.</strong> MoneyCue asks iOS for on-device speech recognition whenever your
+  device supports it, which keeps the audio on the phone. On devices or in languages where on-device
+  recognition is <em>not</em> available, iOS may send the audio to Apple's speech recognition service to
+  transcribe it — this is Apple's system service, governed by Apple's privacy policy.</p>
+  <p>If that matters to you, type instead of speaking, or turn off Speech Recognition for MoneyCue in
+  <em>iOS Settings → Privacy &amp; Security</em>. Everything voice does, typing does too.</p>
+</div>
+
+<h2>8. Permissions the app may ask for</h2>
+<ul>
+  <li><strong>Camera</strong> — only to photograph a receipt, and only when you tap to do it. Optional.</li>
+  <li><strong>Microphone &amp; Speech Recognition</strong> — voice entry and spoken questions. Optional.</li>
+  <li><strong>Face ID / Touch ID</strong> — to unlock the app if you enable the lock. Biometric data never
+      leaves Apple's Secure Enclave and is never seen by the app.</li>
+  <li><strong>Notifications</strong> — local reminders for bills, budgets, goals and the monthly recap. Optional and off by default.</li>
+</ul>
+<p>All are off until you turn them on, and declining any of them leaves the rest of the app working normally.</p>
+
+<h2>9. Sharing and selling</h2>
+<p>We do not sell, rent, share or disclose your information, because we do not have it. No data is shared with
+advertisers, data brokers, analytics providers or anyone else.</p>
+
+<h2>10. Your control over your data</h2>
+<ul>
+  <li><strong>Export it</strong> — <code>Settings → Export transactions (CSV)</code> or
+      <code>Export a copy of everything (JSON)</code>. These files are created only when you ask, and go wherever you
+      choose in the share sheet. Receipt photos are not included in either.</li>
+  <li><strong>Delete it</strong> — <code>Settings → Clear all financial data</code> erases your records, and
+      <code>Start completely over</code> resets the app entirely. With sync on, the deletion also
+      syncs to your iCloud. Deleting the app removes the records on that device but not the copy in your own iCloud, so clear
+      your data inside the app first if you want both gone.</li>
+</ul>
+<p>Because your data never reaches us, there is nothing for us to delete on request — deleting it in
+the app is all it takes. Rights under GDPR, UK GDPR and CCPA (access, correction, deletion, portability,
+and the right not to have data sold) are satisfied directly by these controls; there is no profile held
+anywhere for us to act on.</p>
+
+<h2>11. Children</h2>
+<p>MoneyCue is not directed at children under 13 and collects no information from anyone, including
+children.</p>
+
+<h2>12. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new date at the top. If a
+future version of the app ever collects anything at all, that change will be described here clearly and in
+advance, not buried.</p>
+
+<h2>13. Contact</h2>
+<p>Questions about privacy, or anything else: <a href="mailto:amustafa2020@gmail.com">amustafa2020@gmail.com</a>.</p>
+
+</div></section>
+<footer class="site">
+  <div class="wrap cols">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt=""> MoneyCue</a>
+    <span class="spacer"></span>
+    <a href="https://apps.apple.com/us/app/moneycue/id6799239407">App Store</a>
+    <a href="how-to.html">How to</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="mailto:amustafa2020@gmail.com">amustafa2020@gmail.com</a>
+  </div>
+  <div class="wrap" style="margin-top:16px">© 2026 MoneyCue. Made for people who'd rather not think about budgeting.</div>
+</footer>
+</body>
+</html>
